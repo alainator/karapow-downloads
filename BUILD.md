@@ -1,13 +1,13 @@
-# Build your own Encore setup, for any budget
+# Build your own KaraPOW! setup, for any budget
 
-Encore turns on what your hardware can do and says what it can't (Station → System → **What this setup can do**), so
+KaraPOW! turns on what your hardware can do and says what it can't (Station → System → **What this setup can do**), so
 you can start with what you have and add parts later. Prices are rough, in US dollars, for new parts; used ones are
 cheaper. See [What your devices can do](DEVICES.md) for the details behind each row.
 
 ## 1. What you already have (about $0)
 
-- **Host:** an Android tablet or phone with **Encore Station**, or a Windows laptop with Encore.
-- **TV:** a TV with Android TV / Google TV and the **Encore TV** app, or cast to a TV with Chromecast built in.
+- **Host:** an Android tablet or phone with **KaraPOW! Station**, or a Windows laptop with KaraPOW!.
+- **TV:** a TV with Android TV / Google TV and the **KaraPOW! TV** app, or cast to a TV with Chromecast built in.
 - **Mics:** the all-in-one Bluetooth karaoke mics people already own (each sings through its own speaker).
 - **You get:** the whole party: phones as remotes, the queue, the lyrics on the TV, games, profiles, covers.
 - **You miss:** the singing score from a mic (it needs a mic the TV page can use), voices through the TV's speakers,
@@ -15,14 +15,14 @@ cheaper. See [What your devices can do](DEVICES.md) for the details behind each 
 
 ## 2. Starter (about $30-80 more)
 
-- Add a **streaming stick** with Android TV / Google TV or a Fire TV stick for any TV, and install **Encore TV** on it.
+- Add a **streaming stick** with Android TV / Google TV or a Fire TV stick for any TV, and install **KaraPOW! TV** on it.
 - **One mic with scoring:** let the tablet draw the TV picture (screen mirroring) and sing into the tablet's mic or one
   Bluetooth mic (run the Timing check once: Bluetooth mics hear late).
 - **You miss:** several scored mics, voices through the speakers without delay, the party's own Wi-Fi.
 
 ## 3. Mid (about $200-350)
 
-- A **mini PC** (Intel N100 or N150, 16 GB) on the TV's HDMI, running Encore (Windows installer, or Linux with Docker),
+- A **mini PC** (Intel N100 or N150, 16 GB) on the TV's HDMI, running KaraPOW! (Windows installer, or Linux with Docker),
   the TV page full screen on the TV.
 - A **USB wireless mic set** (the receiver plugs into the mini PC): scored, and through the TV's speakers.
 - Phones join over your Wi-Fi; the tablet or a laptop can be the Station.
@@ -41,6 +41,6 @@ cheaper. See [What your devices can do](DEVICES.md) for the details behind each 
 | Case | Optional: a carry case with room for the drive and mics |
 
 - **You get:** everything, anywhere: its own Wi-Fi and join codes (no internet needed), the Station at the box, songs on
-  its drive (synced at home from Karaoke Studio, or by USB stick), every voice through the speakers.
+  its drive (synced at home from KaraPOW! Studio, or by USB stick), every voice through the speakers.
 - **Coming:** every mic scored separately (each singer their own score), with the voices mixed by the kit itself.
 - The kit software installs on Debian Linux; a step-by-step guide comes with the first kit release.

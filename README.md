@@ -1,6 +1,10 @@
-# Encore downloads
+# KaraPOW! downloads
 
-**Encore** is a karaoke party app: one device hosts the party, a TV shows the music video with the lyrics, and everyone
+> **KaraPOW! used to be called Encore.** The newest installers here (0.17.1) still carry the old name: the files, and the
+> apps once they're installed (*Encore Station*, *Encore TV*). The first release as KaraPOW! comes next; your songs, settings
+> and party history stay.
+
+**KaraPOW!** is a karaoke party app: one device hosts the party, a TV shows the music video with the lyrics, and everyone
 adds songs from their phone's browser. These are the installers. Get them from the
 [latest release](../../releases/latest).
 
@@ -13,7 +17,7 @@ adds songs from their phone's browser. These are the installers. Get them from t
 - **Album covers and profile pictures:** songs show their cover, singers their photo on the TV's Up next.
 - **Open party:** everyone can pause, skip and reorder, so the host gets to sing too.
 - **Each singer on their own mic:** with two or more mics, everyone gets their own score.
-- **Fits your devices:** Encore lists what your setup can do and what to add (Station → System).
+- **Fits your devices:** KaraPOW! lists what your setup can do and what to add (Station → System).
 
 <table>
 <tr>
@@ -58,17 +62,17 @@ Guests never install anything. iPhones and iPads join from the browser like ever
 
 ## Installing
 
-### Android tablet or phone (Encore Station)
+### Android tablet or phone (KaraPOW! Station)
 1. Open the latest release on the device and tap `Encore-Station-<version>.apk`.
 2. When Android asks, allow your browser to **install unknown apps**, then tap **Install**.
-3. Open **Encore Station** and pick your songs folder.
+3. Open **KaraPOW! Station** and pick your songs folder.
 
-### Android TV, Google TV, SHIELD, Chromecast with Google TV (Encore TV)
-Easiest: once Encore Station is running, install the free **Downloader** app on the TV (Play Store), open it and
-type the address the Station shows under **System → TVs → Encore TV on a friend's TV** (it ends in `/tv.apk`). Or copy `Encore-TV-<version>.apk` to the TV with a USB
+### Android TV, Google TV, SHIELD, Chromecast with Google TV (KaraPOW! TV)
+Easiest: once KaraPOW! Station is running, install the free **Downloader** app on the TV (Play Store), open it and
+type the address the Station shows under **System → TVs → KaraPOW! TV on a friend's TV** (it ends in `/tv.apk`). Or copy `Encore-TV-<version>.apk` to the TV with a USB
 stick and open it with a file manager.
 
-### Fire TV (Encore TV)
+### Fire TV (KaraPOW! TV)
 1. Install **Downloader** from the Amazon Appstore.
 2. Settings → My Fire TV → Developer options → **Install unknown apps** → turn on for Downloader.
 3. In Downloader, type the address the Station shows (it ends in `/tv.apk`), or this release's
@@ -78,7 +82,7 @@ stick and open it with a file manager.
 1. Download `Encore-Setup-<version>.exe` and run it.
 2. Windows may say **"Windows protected your PC"**: the installer isn't signed with a paid certificate. Click
    **More info → Run anyway**.
-3. Encore opens in your browser; choose your songs folder. If Windows Firewall asks, allow **private networks** so
+3. KaraPOW! opens in your browser; choose your songs folder. If Windows Firewall asks, allow **private networks** so
    phones and TVs on your Wi-Fi can reach it.
 
 No installer wanted? Unzip `Encore-Windows-portable-<version>.zip` and run `Encore.exe`.
@@ -94,11 +98,11 @@ address (`/tv`). Set a host PIN when the Station asks. Update with `docker pull 
 recreate the container: the party's data stays in the `encore-data` volume.
 
 ## Updating
-From version 0.11 on, Encore checks this page twice a day and the Station's **System** screen says when a new version
+From version 0.11 on, KaraPOW! checks this page twice a day and the Station's **System** screen says when a new version
 is out, with the right download for that device (only the release's name and file list are fetched; set
 `UPDATE_CHECK=0` to turn it off). Install the new version over the old one: your songs, settings and party history stay. (The Android apps update in
 place because every release is signed with the same key.)
 
 ## Songs
-Encore plays karaoke videos you already have (a video with lyrics, or one made by Karaoke Studio). It doesn't come with
+KaraPOW! plays karaoke videos you already have (a video with lyrics, or one made by KaraPOW! Studio). It doesn't come with
 songs and doesn't download any.
